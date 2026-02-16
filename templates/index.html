@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Placement Predictor</title>
+</head>
+<body>
+
+    <h2>Student Placement Prediction</h2>
+
+    <form action="/predict" method="post">
+        
+        <label>Secondary Percentage:</label><br>
+        <input type="number" step="any" name="ssc_p" required><br><br>
+        
+        <label>Higher Secondary Percentage:</label><br>
+        <input type="number" step="any" name="hsc_p" required><br><br>
+        
+        <label>Degree Percentage:</label><br>
+        <input type="number" step="any" name="degree_p" required><br><br>
+        
+        <label>MBA Percentage:</label><br>
+        <input type="number" step="any" name="mba_p" required><br><br>
+        
+        <input type="submit" value="Predict">
+    
+    </form>
+
+    <h3>{{ prediction_text }}</h3>
+
+</body>
+</html>
